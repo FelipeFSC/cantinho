@@ -1,0 +1,49 @@
+.editor-top { display: flex; align-items: center; flex-wrap: wrap; gap: 8px; margin-bottom: 28px; }
+.saved { display: inline-flex; align-items: center; gap: 5px; font-size: 0.76rem; margin-right: 6px; }
+.note-title { width: 100%; font-size: 2.1rem; font-weight: 800; letter-spacing: -0.03em; }
+app-note-editor-page .page.narrow:not(.editor-wrap) { padding-bottom: 0; }
+.editor-wrap { padding-top: 14px; animation: none; }
+.toolbar {
+  position: sticky; top: 10px; z-index: 2; display: flex; flex-wrap: wrap; gap: 2px; width: fit-content; padding: 5px; margin-bottom: 22px;
+  background: color-mix(in srgb, var(--surface) 88%, transparent); backdrop-filter: blur(10px);
+  border: 1px solid var(--line); border-radius: 13px;
+}
+.toolbar button { display: grid; place-items: center; width: 32px; height: 32px; border-radius: 8px; color: var(--muted); transition: background var(--fast), color var(--fast); }
+.toolbar button:hover { background: var(--surface-3); color: var(--text); }
+.toolbar button.on { color: var(--accent); background: color-mix(in srgb, var(--accent) 16%, transparent); }
+
+.prose { min-height: 50vh; outline: none; font-size: 1.02rem; line-height: 1.75; overflow-wrap: anywhere; }
+.prose > * + * { margin-top: 0.8em; }
+.prose h1 { font-size: 1.6rem; margin-top: 1.4em; }
+.prose h2 { font-size: 1.3rem; margin-top: 1.3em; }
+.prose h3 { font-size: 1.1rem; margin-top: 1.2em; }
+.prose ul, .prose ol { padding-left: 1.4em; }
+.prose ul { list-style: disc; }
+.prose ol { list-style: decimal; }
+.prose li::marker { color: var(--ink); }
+.prose a { color: var(--accent); text-decoration: underline; }
+.prose blockquote { border-left: 3px solid var(--c); padding: 4px 16px; color: var(--muted); background: color-mix(in srgb, var(--c) 7%, transparent); border-radius: 0 10px 10px 0; }
+.prose code { font: 0.86em 'JetBrains Mono Variable', monospace; background: var(--surface-3); padding: 2px 6px; border-radius: 6px; }
+.prose pre { background: var(--side); border: 1px solid var(--line); border-radius: 12px; padding: 14px 18px; overflow-x: auto; }
+.prose pre code { background: none; padding: 0; }
+.prose hr { border: 0; border-top: 1px solid var(--line-strong); }
+.prose ul[data-type='taskList'] { list-style: none; padding-left: 0; }
+.prose ul[data-type='taskList'] li { display: flex; gap: 10px; }
+.prose ul[data-type='taskList'] li > label { display: flex; align-items: center; flex: none; height: 1.75em; user-select: none; }
+.prose ul[data-type='taskList'] li > div { flex: 1; min-width: 0; }
+.prose ul[data-type='taskList'] input {
+  appearance: none; display: inline-grid; place-content: center; width: 18px; height: 18px; cursor: pointer;
+  border: 1.8px solid color-mix(in srgb, var(--muted) 55%, transparent); border-radius: 6px; vertical-align: top;
+  transition: background var(--fast), border-color var(--fast);
+}
+.prose ul[data-type='taskList'] input::after {
+  content: ''; width: 5px; height: 9px; margin-top: -2px; border: solid #0b2b1c; border-width: 0 2.4px 2.4px 0;
+  rotate: 45deg; scale: 0; transition: scale 200ms var(--ease);
+}
+.prose ul[data-type='taskList'] input:hover { border-color: #8ee6b4; }
+.prose ul[data-type='taskList'] input:checked { background: #8ee6b4; border-color: #8ee6b4; }
+.prose ul[data-type='taskList'] input:checked::after { scale: 1; }
+.prose ul[data-type='taskList'] li[data-checked='true'] > div > p { color: var(--faint); text-decoration: line-through; }
+.prose p.is-editor-empty:first-child::before { content: attr(data-placeholder); float: left; height: 0; pointer-events: none; color: var(--faint); }
+
+@media (max-width: 860px) { .note-title { font-size: 1.6rem; } .saved { display: none; } }

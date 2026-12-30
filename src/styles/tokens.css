@@ -1,0 +1,67 @@
+@import '@fontsource-variable/plus-jakarta-sans';
+@import '@fontsource-variable/jetbrains-mono';
+
+/* Tema escuro (padrão): marinho profundo com pastéis */
+:root {
+  color-scheme: dark;
+  --bg: #0a0f1f;
+  --side: #070b18;
+  --surface: #111830;
+  --surface-2: #17203c;
+  --surface-3: #1f2949;
+  --line: rgb(164 184 255 / 0.1);
+  --line-strong: rgb(164 184 255 / 0.2);
+  --text: #e9edfb;
+  --muted: #97a2c4;
+  --faint: #66719a;
+  --accent: #93bbff;
+  --accent-ink: #0a1230;
+  --shadow: 0 10px 30px rgb(0 0 0 / 0.35);
+  --shadow-lg: 0 24px 70px rgb(0 0 0 / 0.55);
+  --c: var(--accent);
+  --ink: var(--accent);
+  --tint: 13%;
+  --radius: 16px;
+  --radius-sm: 10px;
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --fast: 150ms;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+  --bg: #f5f6fc;
+  --side: #eceef8;
+  --surface: #ffffff;
+  --surface-2: #f4f5fc;
+  --surface-3: #e9ebf7;
+  --line: rgb(40 52 110 / 0.1);
+  --line-strong: rgb(40 52 110 / 0.2);
+  --text: #1c2445;
+  --muted: #5b6489;
+  --faint: #8b93b3;
+  --accent: #3563d9;
+  --accent-ink: #ffffff;
+  --shadow: 0 8px 24px rgb(48 62 130 / 0.1);
+  --shadow-lg: 0 24px 60px rgb(48 62 130 / 0.22);
+  --ink: #2c55c4;
+  --tint: 26%;
+}
+
+/* Paleta das pastas: --c é o pastel, --ink é a versão legível para texto e ícones */
+[data-color='azul'] { --c: #93bbff; --ink: var(--c); }
+[data-color='ciano'] { --c: #84dcee; --ink: var(--c); }
+[data-color='verde'] { --c: #8ee6b4; --ink: var(--c); }
+[data-color='lima'] { --c: #c6e98f; --ink: var(--c); }
+[data-color='amarelo'] { --c: #ffd98a; --ink: var(--c); }
+[data-color='laranja'] { --c: #ffb694; --ink: var(--c); }
+[data-color='rosa'] { --c: #ffa3c7; --ink: var(--c); }
+[data-color='lilas'] { --c: #c5adff; --ink: var(--c); }
+
+[data-theme='light'] [data-color='azul'] { --c: #8fb4ff; --ink: #2552b3; }
+[data-theme='light'] [data-color='ciano'] { --c: #6fd3ea; --ink: #0a6579; }
+[data-theme='light'] [data-color='verde'] { --c: #74dba2; --ink: #146c43; }
+[data-theme='light'] [data-color='lima'] { --c: #b4dd6c; --ink: #4a660c; }
+[data-theme='light'] [data-color='amarelo'] { --c: #ffcd5c; --ink: #825400; }
+[data-theme='light'] [data-color='laranja'] { --c: #ffa47a; --ink: #9d3f17; }
+[data-theme='light'] [data-color='rosa'] { --c: #ff90bb; --ink: #9f245d; }
+[data-theme='light'] [data-color='lilas'] { --c: #b397ff; --ink: #5535ad; }

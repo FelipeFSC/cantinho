@@ -4,11 +4,11 @@ Notas, tarefas (lista e kanban) e pastas coloridas. Feito em Angular, com SQLite
 
 ## Como abrir
 
-Dê dois cliques em `iniciar.bat`, ou rode `npm start`, e acesse http://localhost:7300.
+Dê dois cliques em `iniciar.bat`, ou rode `npm start`, e acesse http://localhost:4321.
 
 ## Onde ficam os dados
 
-O banco SQLite é salvo dentro do navegador (IndexedDB), ligado ao endereço `localhost:7300`.
+O banco SQLite é salvo dentro do navegador (IndexedDB), ligado ao endereço `localhost:4321`.
 
 - Use sempre o mesmo navegador. Outro navegador ou outra porta começa vazio.
 - Limpar os "dados de sites" do navegador apaga tudo.
